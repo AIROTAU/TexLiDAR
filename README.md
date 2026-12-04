@@ -98,6 +98,8 @@ The TexLidar project uses the **DurLAR** dataset . It is available at the follow
 
 You can access and download the dataset from the provided link.
 
+The LiDAR data was captured using an [Ouster OS1-128 LiDAR sensor](https://ouster.com/products/hardware/os1-lidar-sensor).
+
 ## Contribution  
 
 Contributions are welcome! If you'd like to improve TexLidar, please open an issue or submit a pull request.  
